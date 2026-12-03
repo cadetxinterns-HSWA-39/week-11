@@ -12,11 +12,9 @@
 - Built `Week11_BI_KPI_Framework.ipynb`, run end to end, producing a star-schema model of 11 tables (all 20 relationship checks pass) tied to Weeks 4–10 in 13 checks.
 - Wrote a 41-KPI framework with definitions, formulas, values, alert rules, owners, frequencies and DAX measures.
 - Built five interactive HTML dashboards and an overview page that open offline, with filters, tooltips, table views and light/dark themes.
-- Wrote a Power BI kit: data tables, theme, 36 DAX measures, relationships, Power Query notes, a page-by-page build guide and expected values to check the report against.
 
 ## Decisions made
 
-- Power BI Desktop is not available here, so the deliverable is a kit and offline dashboards, not a `.pbix` file; the team builds the report from the kit.
 - Calendar 2024 (against 2023) is the reporting period for year-based KPIs, so a year slicer reproduces them; published Week 4/6 results (last 365 days) are reported as published.
 - No targets were invented: limits come from the Week 10 control limits or a stated rule; the Week 9 service levels and two supplier-dependency limits are marked as assumptions; 27 KPIs are left for the business to set.
 - Stock figures are shown as recorded with a visible warning, because they are 333 times the recorded maximum.
@@ -34,7 +32,6 @@
 
 ## Open items
 
-- Build the Power BI report from `powerbi_kit/` and check every measure against `outputs/kpi_check_values.csv`; the DAX has not been run in Power BI.
 - Business owners to set targets for the 27 KPIs without one and confirm the suggested owners.
 - Confirm the proposed supplier-dependency limits (25% for one supplier, 50% for one region).
 - Physical stock count and the Week 10 ledger gap remain open; inventory pages carry a warning until they are resolved.
