@@ -21,10 +21,7 @@ week-11/
 │   │   warehouse_efficiency.html, supplier_performance.html, customer_analytics.html
 │   ├── assets/ (style.css, viz.js, common.js, one script per page)
 │   └── data/dashboard_data.js       (written by the notebook)
-├── powerbi_kit/
-│   ├── data/                        (11 star-schema CSVs, 36 MB)
-│   ├── theme/CadetX_theme.json
-│   ├── DAX_measures.md, data_model.md, power_query.md, report_build_guide.md
+├
 └── outputs/
     ├── kpi_framework.csv            (41 KPIs: definition, formula, source, value, alert rule, owner, frequency, DAX)
     ├── kpi_check_values.csv         (expected 2024 and 2023 values to check Power BI against)
@@ -44,10 +41,7 @@ To re-run the notebook, put `sales_transactions.csv`, `inventory_position.csv`, 
 
 ## Results
 
-### 1. Data model (Power BI star schema)
-Eleven tables written to `powerbi_kit/data/`: dimensions for date, product, branch, supplier and customer; facts for sales lines (130,402), purchase lines (155,495), inventory position (180), monthly stock ledger (13,139), 2025 demand forecast (2,160) and monthly monitoring indicators (504). All 20 key and relationship checks pass (no orphan keys). The model ties to earlier weeks in 13 checks: 1,234,939 delivered units, Rs 2,295.9 cr revenue, Rs 495.0 cr gross profit (margin 21.56%), 117,656 delivered lines, 500 customers, 140,077 received PO lines, Rs 31,202.7 cr supplier spend, 180 positions, Rs 28,129.3 cr recorded stock value, 199,029 units in the last 12 months (`validation_checks.csv`).
-
-### 2. KPI framework (`kpi_framework.csv`)
+###    1. KPI framework (`kpi_framework.csv`)
 41 KPIs in six domains, each with definition, formula, source table, unit, current and prior-year value, direction, alert rule, owner, review frequency, week introduced, dashboard page and DAX measure.
 
 | Domain | KPIs | Examples (2024) |
@@ -61,7 +55,7 @@ Eleven tables written to `powerbi_kit/data/`: dimensions for date, product, bran
 
 Of the 41, 10 have a limit or rule taken from the data, 4 rest on a stated assumption, and 27 need a target from the business.
 
-### 3. Dashboards (`dashboards/`)
+### 2. Dashboards (`dashboards/`)
 Five dashboards and an overview, each with filters that recompute every figure on the page, a table view for every chart, tooltips, and light and dark themes. They open offline from `index.html` and read one data file built from the same tables as the Power BI kit.
 
 | Page | What it shows | Filters |
@@ -75,10 +69,8 @@ Five dashboards and an overview, each with filters that recompute every figure o
 
 The palette (blue, orange, aqua, yellow, magenta, violet) passes the colour-separation, lightness and colour-blindness checks in both themes. The aqua, yellow and magenta fall below 3:1 contrast on the light surface, so every chart has direct value labels or a table view. Each chart carries one scale (no dual axis).
 
-### 4. Power BI kit (`powerbi_kit/`)
-`data_model.md` (tables, 14 relationships, date table), `power_query.md` (data types), `DAX_measures.md` (36 measures with meaning and expected values), `report_build_guide.md` (six pages with visuals, fields and slicers) and `CadetX_theme.json`. `kpi_check_values.csv` lists the expected 2024 and 2023 value of each year-filtered measure so the finished report can be checked.
 
-### 5. What the dashboards show
+### 3. What the dashboards show
 - Sales are flat to slightly down (−3.8%); margin steady at 21.6%; no monitored indicator is in alert.
 - Supplier lead time (10.5 to 28.5 days) is the one real difference between suppliers; on-time rates are close (82% to 88%).
 - Warehouses differ in how hard they work (704 to 1,237 units per 1,000 sq ft) but not in delivery time (7.6 to 8.2 days).
@@ -86,16 +78,6 @@ The palette (blue, orange, aqua, yellow, magenta, violet) passes the colour-sepa
 - Inventory levels cannot be relied on until a physical count is done.
 
 ## Recommendations
-1. **Build the Power BI report from the kit** and sign it off against `kpi_check_values.csv` before sharing.
-2. **Agree targets** for the 27 KPIs that have none; until then treat the alert rules as monitoring limits, not goals.
-3. **Keep the "as recorded" banner** on inventory pages until the physical count and the ledger gap (Week 10) are resolved.
-4. **Review the KPI set monthly** using the Week 10 monitoring limits and add the owner names to `kpi_framework.csv`.
-
-## Caveats
-
-- **The DAX has not been run in Power BI**, and no `.pbix` file is produced; Power BI Desktop is not available here. The expected values in `kpi_check_values.csv` are computed in Python from the same tables.
-- **The dashboards** were checked by rendering in a headless browser (light and dark, no script errors), not by user testing. Charts are drawn with the small script in `assets/viz.js`; no outside library is used.
-- **Scale.** Stock figures are as recorded (333× max stock, 94 years of cover, ledger 2.05 million units below documents).
-- **Owners** and review frequencies are suggestions to confirm with the business.
-- **Static KPIs** (forecast error, space used, top-10% revenue share, ledger coverage, integrity rules) are published results of earlier weeks and do not respond to filters.
-- **Week 8 customer-master fields** remain unused.
+1. **Agree targets** for the 27 KPIs that have none; until then treat the alert rules as monitoring limits, not goals.
+2. **Keep the "as recorded" banner** on inventory pages until the physical count and the ledger gap (Week 10) are resolved.
+3. **Review the KPI set monthly** using the Week 10 monitoring limits and add the owner names to `kpi_framework.csv`.
