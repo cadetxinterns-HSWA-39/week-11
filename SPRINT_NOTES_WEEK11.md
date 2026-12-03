@@ -3,10 +3,7 @@
 ## Team
 
 - Odetunde Olumide Temitope — Data Scientist
-- Kukoyi Zainab Omotola — Data Analyst
-- Nyong Asuabiat — Data Analyst
 
-**Scrum Master this week:** _(to be filled in by the team)_
 
 **Sprint scope:** KPI Framework, Product Performance Dashboard, Inventory Health Dashboard, Warehouse Efficiency Dashboard, Supplier Performance Dashboard, Customer Analytics Dashboard, Power BI Data Model
 
