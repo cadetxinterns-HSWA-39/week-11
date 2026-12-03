@@ -1,0 +1,12 @@
+table,rows,columns,size_mb
+dim_date,2223,8,0.102888
+dim_product,30,14,0.003129
+dim_branch,6,10,0.000595
+dim_supplier,8,10,0.000797
+dim_customer,500,23,0.082952
+fact_sales_lines,130402,17,14.964774
+fact_purchase_lines,155495,18,19.665152
+fact_inventory_position,180,27,0.037633
+fact_stock_ledger_month,13139,11,0.887028
+fact_demand_forecast_2025,2160,9,0.167249
+fact_monitoring_monthly,504,7,0.03769

@@ -1,0 +1,7 @@
+dimension,groups,top_group,top_share_pct,hhi,effective_n,evenness
+Supplier,8,SUP0005,12.9014,0.125,7.9971,0.9996
+Province,6,Zhejiang,24.7642,0.1863,5.3689,0.8948
+Region,3,East China,62.3716,0.4668,2.1422,0.7141
+Supplier type,3,OEM,38.1189,0.3448,2.9002,0.9667
+Lead-time band,3,13-20 days,37.3855,0.3426,2.9189,0.973
+Country,1,China,100.0,1.0,1.0,1.0

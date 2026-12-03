@@ -1,0 +1,20 @@
+kpi_id,kpi,unit,value,period,source_table
+I01,Recorded stock value,Rs cr,28129.267741,as recorded,fact_inventory_position
+I02,Stock-to-max ratio,x,333.29763795842257,as recorded,fact_inventory_position
+I03,Cover at forecast demand,years,93.78546604267613,as recorded,fact_inventory_position
+I04,Annual turnover,turns a year,0.01031063862457265,published result,fact_inventory_position
+I05,Positions below reorder level,positions,0.0,as recorded,fact_inventory_position
+I06,"Stockout risk, recorded reorder levels",%,39.45379195857879,as recorded,fact_inventory_position
+I07,"Stockout risk, recommended reorder points",%,4.867089351293879,as recorded,fact_inventory_position
+I08,"Average reorder point, recorded",units,64.55,as recorded,fact_inventory_position
+I09,"Average reorder point, recommended",units,128.65,as recorded,fact_inventory_position
+I10,Demand forecast error,%,32.66656494339969,published result,Week 9 back-test
+I11,Ledger gap against documents,units,2054861.0,as recorded,fact_inventory_position
+W06,Space used at max stock,%,3.0215502852023075,published result,Week 6 space table
+C03,Top-10% customer revenue share,%,14.329682221529923,published result,Week 8 concentration
+C04,At-risk customers,customers,65.0,as recorded,dim_customer
+C05,Gross profit of at-risk customers,Rs lakh a year,1055.827841590598,as recorded,dim_customer
+C06,Average customer lifetime value,Rs lakh,62.38106034510834,as recorded,dim_customer
+Q01,Ledger coverage of delivered units,%,90.0123811783416,published result,Week 10 reconciliation
+Q02,Integrity rules passing,%,77.41935483870968,published result,Week 10 integrity checks
+Q03,"Monitoring alerts, last 3 months",indicators,0.0,as recorded,fact_monitoring_monthly

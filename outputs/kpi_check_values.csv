@@ -1,0 +1,23 @@
+kpi_id,kpi,dax_measure,powerbi_check_filter,unit,expected_2024,expected_2023
+P01,Net revenue,Net Revenue,Year = 2024,Rs cr,367.8,382.467531
+P02,Revenue growth,Revenue YoY %,Year = 2024,%,-3.835,
+P03,Gross profit,Gross Profit,Year = 2024,Rs cr,79.363,82.455872
+P04,Gross margin,Gross Margin %,Year = 2024,%,21.5777,21.558920775421324
+P05,Units delivered,Units Delivered,Year = 2024,units,199858.0,204638.0
+P06,Average order value,Avg Order Value,Year = 2024,Rs lakh,12.4425,12.656106254136334
+P07,Order cancellation rate,Order Cancellation Rate,Year = 2024,%,10.856,9.68320382546324
+P08,A-class revenue share,A-Class Revenue Share,Year = 2024,%,81.406,81.40588802033498
+W01,"Units shipped per 1,000 sq ft",Units per 1000 sqft,Year = 2024,units,884.01,905.1574663835811
+W02,Operating cost per unit shipped,Cost per Unit Shipped,Year = 2024,Rs,854.41,834.4491247959812
+W03,Revenue per employee,Revenue per Employee (lakh),Year = 2024,Rs lakh,88.413,91.93931033653845
+W04,Order-to-delivery time,Order to Delivery Days,Year = 2024,days,7.997,8.092624706722432
+W05,Peak-to-average month,Peak to Average Month,Year = 2024,x,1.0687,1.12172714745062
+S01,On-time receipt rate,On-Time Receipt Rate,Year = 2024,%,85.202,84.45480600590324
+S02,Order-to-receipt lead time,Avg Lead Time,Year = 2024,days,17.838,17.789493947041965
+S03,PO line cancellation rate,PO Cancellation Rate,Year = 2024,%,10.465,10.157571099154497
+S04,Supplier spend,Supplier Spend,Year = 2024,Rs cr,5082.61,5262.560385463
+S05,Largest supplier share of spend,Top Supplier Share,Year = 2024,%,13.346,13.638770075582753
+S06,East China share of spend,East China Share,Year = 2024,%,62.398,63.263133402717074
+S07,Supplier lead-time spread,Supplier Lead Time Spread,Year = 2024,days,18.007,17.94332107280064
+C01,Active customers,Active Customers,Year = 2024,customers,500.0,500.0
+C02,Customer retention,Customer Retention %,Year = 2024,%,100.0,100.0

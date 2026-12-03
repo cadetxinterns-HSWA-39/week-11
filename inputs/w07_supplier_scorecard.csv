@@ -1,0 +1,9 @@
+supplier_id,speed (planned lead time),duty (import duty rate),declared reliability,score,rank,label
+SUP0001,50.0,70.0,100.0,73.33,2,SUP0001 Shenzhen OEM
+SUP0002,100.0,30.0,100.0,76.67,1,SUP0002 Guangzhou Local Vendor
+SUP0003,66.67,70.0,50.0,62.22,4,SUP0003 Shanghai Distributor
+SUP0004,55.56,70.0,0.0,41.85,6,SUP0004 Ningbo Distributor
+SUP0005,0.0,100.0,0.0,33.33,7,SUP0005 Tianjin OEM
+SUP0006,100.0,0.0,0.0,33.33,7,SUP0006 Qingdao Distributor
+SUP0007,88.89,0.0,100.0,62.96,3,SUP0007 Suzhou Local Vendor
+SUP0008,11.11,100.0,50.0,53.7,5,SUP0008 Hangzhou OEM

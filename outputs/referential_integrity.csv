@@ -1,0 +1,21 @@
+fact,column,dimension,rows,orphan_rows,result
+fact_sales_lines,product_id,dim_product,130402,0,PASS
+fact_sales_lines,branch_id,dim_branch,130402,0,PASS
+fact_purchase_lines,product_id,dim_product,155495,0,PASS
+fact_purchase_lines,branch_id,dim_branch,155495,0,PASS
+fact_inventory_position,product_id,dim_product,180,0,PASS
+fact_inventory_position,branch_id,dim_branch,180,0,PASS
+fact_stock_ledger_month,product_id,dim_product,13139,0,PASS
+fact_stock_ledger_month,branch_id,dim_branch,13139,0,PASS
+fact_demand_forecast_2025,product_id,dim_product,2160,0,PASS
+fact_demand_forecast_2025,branch_id,dim_branch,2160,0,PASS
+fact_sales_lines,customer_id,dim_customer,130402,0,PASS
+fact_purchase_lines,supplier_id,dim_supplier,155495,0,PASS
+fact_sales_lines,order_date,dim_date,130402,0,PASS
+fact_purchase_lines,order_date,dim_date,155495,0,PASS
+fact_stock_ledger_month,month_start,dim_date,13139,0,PASS
+(dimension key),product_id,dim_product,30,0,PASS
+(dimension key),branch_id,dim_branch,6,0,PASS
+(dimension key),supplier_id,dim_supplier,8,0,PASS
+(dimension key),customer_id,dim_customer,500,0,PASS
+(dimension key),date,dim_date,2223,0,PASS

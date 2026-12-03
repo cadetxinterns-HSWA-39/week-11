@@ -1,0 +1,51 @@
+customer_id,customer_type,industry,region,branch,orders,revenue_cr,gross_profit_cr,revenue_share_pct,recency,segment,in_top50_window_A,in_top50_window_B,stable_high_value
+C0153,Retail,Rental,East,PUN001,56,8.496697,1.817907,0.37008152149156,19,Champions,True,True,True
+C0288,Dealer,Infrastructure,North,DEL001,55,7.629116,1.622422,0.3322932260519122,74,"At risk, high value",False,True,True
+C0483,Corporate,Rental,North,DEL001,47,7.535294,1.586164,0.3282067217892109,13,Champions,True,True,True
+C0475,Fleet Owner,Construction,East,KOL001,55,7.444214,1.597726,0.3242396478806731,13,Champions,True,False,True
+C0495,Fleet Owner,Infrastructure,North,AHM001,48,7.416532,1.576162,0.3230339326859416,36,Champions,True,True,True
+C0240,Corporate,Manufacturing,South,HYD001,46,7.277858,1.554147,0.316993857947332,51,Loyal,True,False,False
+C0420,Retail,Rental,South,CHN001,46,7.254591,1.574857,0.31598044217405624,39,Loyal,True,False,False
+C0110,Dealer,Logistics,Central,CHN001,42,7.123045,1.537034,0.31025083408915827,193,"At risk, high value",True,True,True
+C0083,Dealer,Infrastructure,North,DEL001,45,7.037874,1.484126,0.3065411321582835,88,"At risk, high value",True,False,False
+C0206,Retail,Construction,West,PUN001,40,7.027954,1.483593,0.3061090573540159,20,Champions,True,True,True
+C0178,Dealer,Logistics,East,KOL001,54,7.023697,1.533858,0.3059236397691603,22,Champions,True,True,True
+C0254,Dealer,Mining,West,AHM001,48,7.022762,1.498809,0.30588291497662096,97,"At risk, high value",True,False,True
+C0466,Retail,Manufacturing,South,DEL001,47,6.927673,1.468332,0.3017412253533343,18,Champions,False,True,False
+C0207,Corporate,Rental,East,KOL001,45,6.83122,1.439124,0.29754012544446085,79,"At risk, high value",False,True,True
+C0046,Retail,Rental,West,AHM001,46,6.82362,1.455205,0.2972091003928042,22,Champions,False,True,True
+C0304,Dealer,Construction,North,DEL001,48,6.790388,1.455469,0.2957616497985077,6,Champions,False,True,False
+C0359,Fleet Owner,Mining,South,HYD001,46,6.72213,1.45439,0.2927886092753525,33,Champions,True,False,True
+C0134,Fleet Owner,Infrastructure,West,AHM001,48,6.694389,1.427667,0.29158032428087793,37,Loyal,True,False,False
+C0107,Fleet Owner,Construction,North,DEL001,49,6.682507,1.455415,0.2910627927461695,20,Champions,True,False,False
+C0142,Retail,Manufacturing,West,AHM001,45,6.65801,1.410553,0.2899958031816388,23,Champions,True,False,False
+C0490,Government,Logistics,West,PUN001,44,6.651066,1.439454,0.2896933508186515,2,Champions,False,True,False
+C0200,Retail,Logistics,East,DEL001,47,6.626887,1.430493,0.288640212039177,36,Loyal,False,True,True
+C0462,Retail,Logistics,South,CHN001,49,6.494922,1.408908,0.28289235402051005,48,Loyal,True,False,True
+C0440,Retail,Manufacturing,South,HYD001,44,6.468052,1.386979,0.2817220062391924,71,"At risk, high value",False,True,True
+C0049,Dealer,Manufacturing,South,KOL001,39,6.458984,1.36293,0.28132704108545264,6,Champions,True,False,True
+C0221,Dealer,Logistics,North,DEL001,44,6.43368,1.352075,0.2802249018871474,117,"At risk, high value",True,False,False
+C0371,Retail,Rental,South,HYD001,47,6.43316,1.379148,0.2802022528046656,59,"At risk, high value",False,True,False
+C0375,Fleet Owner,Mining,West,PUN001,42,6.373842,1.359947,0.2776186022764855,58,Loyal,False,True,False
+C0403,Government,Construction,East,KOL001,45,6.32369,1.367113,0.27543418538297443,21,Champions,False,True,True
+C0201,Dealer,Infrastructure,South,CHN001,47,6.31336,1.356524,0.2749842526482885,18,Champions,False,True,True
+C0076,Government,Mining,South,CHN001,45,6.275994,1.324915,0.27335674184826186,86,"At risk, high value",True,False,False
+C0294,Government,Infrastructure,South,HYD001,45,6.258765,1.378989,0.27260631676734187,4,Champions,False,False,True
+C0356,Dealer,Mining,East,DEL001,45,6.247945,1.343123,0.2721350416280096,26,Champions,True,False,False
+C0165,Fleet Owner,Manufacturing,North,DEL001,50,6.216818,1.374365,0.27077927626183645,7,Champions,False,True,False
+C0291,Retail,Construction,South,HYD001,46,6.19839,1.330363,0.2699766276234248,28,Champions,False,False,True
+C0062,Dealer,Construction,South,HYD001,36,6.191815,1.326765,0.2696902473978139,61,"At risk, high value",False,True,False
+C0113,Corporate,Logistics,South,CHN001,41,6.170175,1.300064,0.2687476971191495,8,Champions,False,True,False
+C0380,Fleet Owner,Manufacturing,South,HYD001,50,6.115426,1.326421,0.26636305362531404,58,Loyal,True,False,False
+C0082,Fleet Owner,Manufacturing,West,AHM001,46,6.092952,1.301202,0.265384177702823,13,Champions,False,False,True
+C0244,Government,Logistics,North,KOL001,44,6.088658,1.30285,0.265197148548637,22,Champions,False,False,False
+C0197,Government,Manufacturing,West,AHM001,47,6.079807,1.311857,0.26481163503124056,74,"At risk, high value",False,True,False
+C0060,Dealer,Mining,South,HYD001,44,6.057503,1.292906,0.26384016361648405,37,Loyal,False,True,False
+C0069,Dealer,Logistics,North,DEL001,47,6.051736,1.305033,0.2635889765805756,20,Champions,True,False,False
+C0246,Retail,Manufacturing,North,DEL001,35,6.039977,1.26873,0.26307680242499265,59,"At risk, high value",False,False,True
+C0013,Dealer,Construction,West,AHM001,44,6.032818,1.283965,0.26276498553751765,65,"At risk, high value",True,False,False
+C0070,Government,Logistics,West,AHM001,41,6.025423,1.288813,0.2624428894510702,11,Champions,False,False,True
+C0129,Corporate,Mining,North,DEL001,36,5.994182,1.271388,0.2610821587091221,61,"At risk, high value",False,False,True
+C0257,Corporate,Logistics,North,DEL001,43,5.98126,1.297147,0.26051932900945013,8,Champions,False,True,False
+C0478,Retail,Rental,North,DEL001,44,5.952829,1.275965,0.25928099042475933,2,Champions,False,False,False
+C0272,Government,Construction,North,DEL001,39,5.925307,1.24293,0.2580822441784838,18,Champions,True,False,False

@@ -1,0 +1,14 @@
+check,notebook_value,published_value,tied
+"Delivered units (Weeks 4, 9)",1234939.0,1234939.0,yes
+"Delivered revenue ex-GST, Rs cr (Week 4 product table)",2295.898743,2295.898743,yes
+"Gross profit, Rs cr (Week 4 product table)",495.000674,495.000674,yes
+Gross margin % (Week 4: 21.56),21.560213642226817,21.56,yes
+Delivered order lines (Week 4),117656.0,117656.0,yes
+Active customers in sales = Week 8 customers,500.0,500.0,yes
+"Customer revenue, Week 8 vs sales, Rs cr",2295.898743,2295.898743,yes
+"Received PO lines (Weeks 7, 9)",140077.0,140077.0,yes
+"Supplier spend, Week 7 vs source, Rs cr",31202.74291077,31202.743000000002,yes
+"Positions (Weeks 3, 5, 9)",180.0,180.0,yes
+"Recorded stock value, Rs cr (Week 5 table)",28129.267741,28129.267741,yes
+"Units shipped, last 12 months (Weeks 4, 6)",199029.0,199029.0,yes
+Last-12-month units from source (365 days to 2024-12-31),199029.0,199029.0,yes
