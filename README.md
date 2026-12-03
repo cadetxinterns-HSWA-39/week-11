@@ -1,6 +1,6 @@
 # CadetX — Heavy Supplier, Inventory & Warehouse Analytics
 
-## Week 11 submission: KPI Framework, BI Dashboards & Power BI Kit
+## Week 11 submission: KPI Framework, BI Dashboards &  
 
 Phase 4 (BI, Strategy & Final Delivery), sprint 2 of 3.
 
@@ -12,7 +12,7 @@ Phase 4 (BI, Strategy & Final Delivery), sprint 2 of 3.
 
 ```
 week-11/
-├── Week11_BI_KPI_Framework.ipynb   (builds the model, KPI framework, dashboard data and Power BI kit; run end to end)
+├── Week11_BI_KPI_Framework.ipynb   (builds the model, KPI framework; run end to end)
 ├── README.md
 ├── SPRINT_NOTES_WEEK11.md
 ├── inputs/                          (34 result tables from Weeks 4-10 that the notebook reads)
@@ -56,7 +56,7 @@ To re-run the notebook, put `sales_transactions.csv`, `inventory_position.csv`, 
 Of the 41, 10 have a limit or rule taken from the data, 4 rest on a stated assumption, and 27 need a target from the business.
 
 ### 2. Dashboards (`dashboards/`)
-Five dashboards and an overview, each with filters that recompute every figure on the page, a table view for every chart, tooltips, and light and dark themes. They open offline from `index.html` and read one data file built from the same tables as the Power BI kit.
+Five dashboards and an overview, each with filters that recompute every figure on the page, a table view for every chart, tooltips, and light and dark themes. They open offline from `index.html` and read one data file built from the same tables.
 
 | Page | What it shows | Filters |
 |---|---|---|
